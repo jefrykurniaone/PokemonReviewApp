@@ -1,0 +1,16 @@
+﻿using PokemonReviewApp.Models;
+
+namespace PokemonReviewApp.Interfaces
+{
+    public interface ICountryRepository
+    {
+        ICollection<Country> GetCountries();
+        Country GetCountry(int countryId);
+        Country GetCountryByOwner(int ownerId);
+        ICollection<Owner> GetOwnersByCountry(int countryId);
+        bool CountryExists(int countryId);
+        bool UpdateCountry(Country country);
+        bool DeleteCountry(Country country);
+        bool CreateCountry(Country country);
+    }
+}
